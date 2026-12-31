@@ -4,7 +4,7 @@ export function CartProductProvider({ children }) {
   const [quantities, setQuantities] = useState({});
   const [selectedProducts, setSelectedProducts] = useState({});
   return (
-    <CartProductContext.Provider
+    <CartProductContext
       value={{
         quantities,
         setQuantities,
@@ -13,6 +13,6 @@ export function CartProductProvider({ children }) {
       }}
     >
       {children}
-    </CartProductContext.Provider>
+    </CartProductContext>
   );
 }
